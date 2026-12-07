@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "NSE F&O ban history: daily ban list and ban episodes, 2018-2026"
+authors:
+  - family-names: Lalwani
+    given-names: Abhishek
+    affiliation: tietiy.in
+type: dataset
+license: CC-BY-4.0
+repository-code: "https://github.com/tietiy/nse-fno-ban-history"
+url: "https://tietiy.in/articles/fno-ban-history-most-banned-stocks/"
+date-released: "2026-12-08"
+keywords:
+  - NSE
+  - F&O ban
+  - MWPL
+  - India
+  - derivatives
