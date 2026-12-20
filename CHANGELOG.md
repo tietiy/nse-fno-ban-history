@@ -1,0 +1,11 @@
+# Changelog — NSE F&O ban history
+
+Semantic versioning: PATCH = new or corrected rows (same columns); MINOR = columns or files added; MAJOR = a change that can break a reader. Each MINOR / MAJOR version is a GitHub Release with a DOI on Zenodo.
+
+## 1.1.0 — 2026-12-19
+
+Every CSV gains two columns at the end: row_id (stable row id) and source (tietiy.in/data/open/tietiy-nse-fno-ban). datapackage.json, SHA256SUMS and CHANGELOG.md added. Updated each NSE trading evening from NSE's ban-list file.
+
+## 1.0.0 — 2026-12-08
+
+First release: daily ban list, ban episodes and sessions, 1 Jan 2018 to 8 Dec 2026.

@@ -1,0 +1,223 @@
+{
+ "profile": "tabular-data-package",
+ "name": "tietiy-nse-fno-ban",
+ "id": "https://tietiy.in/data/open/tietiy-nse-fno-ban/",
+ "title": "NSE F&O ban history",
+ "description": "Every stock that the National Stock Exchange of India (NSE) placed in the F&O ban period (open interest above 95% of the market-wide position limit), for every trading session since 1 January 2018, taken from NSE's public daily ban-list files: the daily list, one row per ban spell (episode) and one row per session with the number of stocks in the ban. Updated each NSE trading evening.",
+ "version": "1.1.0",
+ "homepage": "https://tietiy.in/data/open/tietiy-nse-fno-ban/",
+ "keywords": [
+  "NSE",
+  "F&O ban",
+  "MWPL",
+  "India",
+  "derivatives",
+  "open data"
+ ],
+ "created": "2026-12-08",
+ "modified": "2026-12-20",
+ "temporalCoverage": "2018-01-01/2026-12-18",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "attribution": "Data: tietiy.in (https://tietiy.in/data/open/tietiy-nse-fno-ban/)",
+ "contributors": [
+  {
+   "title": "Abhishek Lalwani",
+   "role": "author",
+   "organization": "tietiy.in",
+   "path": "https://tietiy.in/authors/abhishek/"
+  },
+  {
+   "title": "tietiy.in",
+   "role": "publisher",
+   "path": "https://tietiy.in/"
+  }
+ ],
+ "sources": [
+  {
+   "title": "NSE daily F&O ban-list file (fo_secban)",
+   "path": "https://nsearchives.nseindia.com/archives/fo/sec_ban/fo_secban_DDMMYYYY.csv"
+  }
+ ],
+ "resources": [
+  {
+   "name": "fno_ban_daily",
+   "path": "data/fno_ban_daily.csv",
+   "title": "Daily ban list",
+   "description": "One row per stock in the ban per session.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 534786,
+   "hash": "sha256:097f09ffb2ae8d7ffe3e7f41700e44407bd06bbd55c3abbc61870923a7f62a66",
+   "profile": "tabular-data-resource",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "trading session (the trade date on NSE's ban-list file)"
+     },
+     {
+      "name": "symbol",
+      "type": "string",
+      "description": "NSE symbol in the ban that session"
+     },
+     {
+      "name": "row_id",
+      "type": "string",
+      "description": "stable id of the row: {date}:{symbol}",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "the credit, always this value",
+      "constraints": {
+       "enum": [
+        "tietiy.in/data/open/tietiy-nse-fno-ban"
+       ]
+      }
+     }
+    ],
+    "primaryKey": "row_id",
+    "missingValues": [
+     ""
+    ]
+   },
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "header": true
+   }
+  },
+  {
+   "name": "ban_episodes",
+   "path": "data/ban_episodes.csv",
+   "title": "Ban episodes",
+   "description": "One row per ban spell (consecutive sessions in the ban).",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 117419,
+   "hash": "sha256:3eafa68e58b989069110930409beaced8f0c0c6ee540bb46739968c1f3680f3d",
+   "profile": "tabular-data-resource",
+   "schema": {
+    "fields": [
+     {
+      "name": "symbol",
+      "type": "string",
+      "description": "NSE symbol"
+     },
+     {
+      "name": "start",
+      "type": "date",
+      "description": "first session of the spell"
+     },
+     {
+      "name": "end",
+      "type": "date",
+      "description": "last session of the spell (the latest session while it is still running)"
+     },
+     {
+      "name": "days",
+      "type": "integer",
+      "description": "sessions in the spell",
+      "unit": "sessions"
+     },
+     {
+      "name": "row_id",
+      "type": "string",
+      "description": "stable id of the row: {symbol}:{start}",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "the credit, always this value",
+      "constraints": {
+       "enum": [
+        "tietiy.in/data/open/tietiy-nse-fno-ban"
+       ]
+      }
+     }
+    ],
+    "primaryKey": "row_id",
+    "missingValues": [
+     ""
+    ]
+   },
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "header": true
+   }
+  },
+  {
+   "name": "sessions",
+   "path": "data/sessions.csv",
+   "title": "Sessions",
+   "description": "One row per session NSE published a ban-list file for.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 140151,
+   "hash": "sha256:0812d0195659d0a02c762296abd79a68677616f6ad8bd3fbdecefac61a7532c9",
+   "profile": "tabular-data-resource",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "trading session"
+     },
+     {
+      "name": "banned",
+      "type": "integer",
+      "description": "stocks in the ban that session (0 = NSE's list said NIL)",
+      "unit": "stocks"
+     },
+     {
+      "name": "row_id",
+      "type": "string",
+      "description": "stable id of the row: {date}",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "the credit, always this value",
+      "constraints": {
+       "enum": [
+        "tietiy.in/data/open/tietiy-nse-fno-ban"
+       ]
+      }
+     }
+    ],
+    "primaryKey": "row_id",
+    "missingValues": [
+     ""
+    ]
+   },
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "header": true
+   }
+  }
+ ]
+}

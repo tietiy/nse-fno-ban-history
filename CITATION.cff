@@ -1,18 +1,21 @@
 cff-version: 1.2.0
-message: "If you use this dataset, please cite it as below."
-title: "NSE F&O ban history: daily ban list and ban episodes, 2018-2026"
-authors:
-  - family-names: Lalwani
-    given-names: Abhishek
-    affiliation: tietiy.in
+message: "If you use this dataset, please cite it as below and credit \"Data: tietiy.in\" with a link."
+title: "NSE F&O ban history"
 type: dataset
+authors:
+  - family-names: "Lalwani"
+    given-names: "Abhishek"
+    affiliation: "tietiy.in"
+version: "1.1.0"
+date-released: "2026-12-20"
 license: CC-BY-4.0
 repository-code: "https://github.com/tietiy/nse-fno-ban-history"
-url: "https://tietiy.in/articles/fno-ban-history-most-banned-stocks/"
-date-released: "2026-12-08"
+url: "https://tietiy.in/data/open/tietiy-nse-fno-ban/"
+abstract: "Every stock that the National Stock Exchange of India (NSE) placed in the F&O ban period (open interest above 95% of the market-wide position limit), for every trading session since 1 January 2018, taken from NSE's public daily ban-list files: the daily list, one row per ban spell (episode) and one row per session with the number of stocks in the ban. Updated each NSE trading evening."
 keywords:
-  - NSE
-  - F&O ban
-  - MWPL
-  - India
-  - derivatives
+  - "NSE"
+  - "F&O ban"
+  - "MWPL"
+  - "India"
+  - "derivatives"
+  - "open data"
