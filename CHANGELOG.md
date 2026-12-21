@@ -2,6 +2,10 @@
 
 Semantic versioning: PATCH = new or corrected rows (same columns); MINOR = columns or files added; MAJOR = a change that can break a reader. Each MINOR / MAJOR version is a GitHub Release with a DOI on Zenodo.
 
+## 1.1.1 — 2026-12-21
+
+Data till 2026-12-21. fno_ban_daily.csv: +5 rows; sessions.csv: +1 rows.
+
 ## 1.1.0 — 2026-12-19
 
 Every CSV gains two columns at the end: row_id (stable row id) and source (tietiy.in/data/open/tietiy-nse-fno-ban). datapackage.json, SHA256SUMS and CHANGELOG.md added. Updated each NSE trading evening from NSE's ban-list file.

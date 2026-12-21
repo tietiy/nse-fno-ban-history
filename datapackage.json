@@ -1,10 +1,10 @@
 {
  "profile": "tabular-data-package",
  "name": "tietiy-nse-fno-ban",
- "id": "https://tietiy.in/data/open/tietiy-nse-fno-ban/",
+ "id": "https://doi.org/10.5281/zenodo.25441101",
  "title": "NSE F&O ban history",
  "description": "Every stock that the National Stock Exchange of India (NSE) placed in the F&O ban period (open interest above 95% of the market-wide position limit), for every trading session since 1 January 2018, taken from NSE's public daily ban-list files: the daily list, one row per ban spell (episode) and one row per session with the number of stocks in the ban. Updated each NSE trading evening.",
- "version": "1.1.0",
+ "version": "1.1.1",
  "homepage": "https://tietiy.in/data/open/tietiy-nse-fno-ban/",
  "keywords": [
   "NSE",
@@ -15,8 +15,8 @@
   "open data"
  ],
  "created": "2026-12-08",
- "modified": "2026-12-20",
- "temporalCoverage": "2018-01-01/2026-12-18",
+ "modified": "2026-12-21",
+ "temporalCoverage": "2018-01-01/2026-12-21",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -53,8 +53,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 534786,
-   "hash": "sha256:097f09ffb2ae8d7ffe3e7f41700e44407bd06bbd55c3abbc61870923a7f62a66",
+   "bytes": 535179,
+   "hash": "sha256:f1b12df9256ed9710ec23f8f44994429aabf6ccb70de849eb60e5b6b3fa8d2b2",
    "profile": "tabular-data-resource",
    "schema": {
     "fields": [
@@ -108,7 +108,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "bytes": 117419,
-   "hash": "sha256:3eafa68e58b989069110930409beaced8f0c0c6ee540bb46739968c1f3680f3d",
+   "hash": "sha256:57a885a8cc626efc25dca7309769e5d646fecef445cce0af3662ab8aaea5e154",
    "profile": "tabular-data-resource",
    "schema": {
     "fields": [
@@ -172,8 +172,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 140151,
-   "hash": "sha256:0812d0195659d0a02c762296abd79a68677616f6ad8bd3fbdecefac61a7532c9",
+   "bytes": 140214,
+   "hash": "sha256:ef573043d480d645f4caecdbfdf0de126b73873f1e856d9407da92a92b110410",
    "profile": "tabular-data-resource",
    "schema": {
     "fields": [
@@ -219,5 +219,6 @@
     "header": true
    }
   }
- ]
+ ],
+ "doi": "10.5281/zenodo.25441101"
 }
