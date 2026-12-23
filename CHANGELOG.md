@@ -2,6 +2,10 @@
 
 Semantic versioning: PATCH = new or corrected rows (same columns); MINOR = columns or files added; MAJOR = a change that can break a reader. Each MINOR / MAJOR version is a GitHub Release with a DOI on Zenodo.
 
+## 1.1.3 — 2026-12-23
+
+Data till 2026-12-23. fno_ban_daily.csv: +5 rows; sessions.csv: +1 rows.
+
 ## 1.1.2 — 2026-12-22
 
 Data till 2026-12-22. fno_ban_daily.csv: +5 rows; sessions.csv: +1 rows.
