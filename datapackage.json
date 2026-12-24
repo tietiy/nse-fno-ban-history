@@ -4,7 +4,7 @@
  "id": "https://doi.org/10.5281/zenodo.25441101",
  "title": "NSE F&O ban history",
  "description": "Every stock that the National Stock Exchange of India (NSE) placed in the F&O ban period (open interest above 95% of the market-wide position limit), for every trading session since 1 January 2018, taken from NSE's public daily ban-list files: the daily list, one row per ban spell (episode) and one row per session with the number of stocks in the ban. Updated each NSE trading evening.",
- "version": "1.1.3",
+ "version": "1.1.4",
  "homepage": "https://tietiy.in/data/open/tietiy-nse-fno-ban/",
  "keywords": [
   "NSE",
@@ -15,8 +15,8 @@
   "open data"
  ],
  "created": "2026-12-08",
- "modified": "2026-12-23",
- "temporalCoverage": "2018-01-01/2026-12-23",
+ "modified": "2026-12-24",
+ "temporalCoverage": "2018-01-01/2026-12-24",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -53,8 +53,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 535965,
-   "hash": "sha256:d8bf89466b250e589290c7bab9a1719bb53ccd29fdf5b99805ad810c8bf65f19",
+   "bytes": 536358,
+   "hash": "sha256:9f991db33a2c9782eff8c3803c43990b39a5ba6af2ca494fd6e182cbd25e407a",
    "profile": "tabular-data-resource",
    "schema": {
     "fields": [
@@ -107,8 +107,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 117420,
-   "hash": "sha256:4dd6c3efb1ccba3fbf6965acec6c05aa934940fbb71c8999d705f4092d6832cd",
+   "bytes": 117421,
+   "hash": "sha256:6c2efa770c3b177f6647458dd94e97951d83a8e2dbc19ef09be9672f84b27ed3",
    "profile": "tabular-data-resource",
    "schema": {
     "fields": [
@@ -172,8 +172,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 140340,
-   "hash": "sha256:bfec74f5542f49a313f5c70f12ea58c1659b894c3059b7d264065f51d17b47ec",
+   "bytes": 140403,
+   "hash": "sha256:d0a4d68ebe8ad92c1e559a3dd9ed14d5d52224509cb40767736053caa5966557",
    "profile": "tabular-data-resource",
    "schema": {
     "fields": [
