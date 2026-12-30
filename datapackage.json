@@ -4,7 +4,7 @@
  "id": "https://doi.org/10.5281/zenodo.25441101",
  "title": "NSE F&O ban history",
  "description": "Every stock that the National Stock Exchange of India (NSE) placed in the F&O ban period (open interest above 95% of the market-wide position limit), for every trading session since 1 January 2018, taken from NSE's public daily ban-list files: the daily list, one row per ban spell (episode) and one row per session with the number of stocks in the ban. Updated each NSE trading evening.",
- "version": "1.1.6",
+ "version": "1.1.7",
  "homepage": "https://tietiy.in/data/open/tietiy-nse-fno-ban/",
  "keywords": [
   "NSE",
@@ -15,8 +15,8 @@
   "open data"
  ],
  "created": "2026-12-08",
- "modified": "2026-12-29",
- "temporalCoverage": "2018-01-01/2026-12-29",
+ "modified": "2026-12-30",
+ "temporalCoverage": "2018-01-01/2026-12-30",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -53,8 +53,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 537144,
-   "hash": "sha256:54cd6f3a4268a5a54d61a067f6774a21531aa22bc69d6ad5436531861794d3f0",
+   "bytes": 537215,
+   "hash": "sha256:fc974b46512a288f22adeed1d867fe3d96cb6007eb248aa252a65ad670d6807a",
    "profile": "tabular-data-resource",
    "schema": {
     "fields": [
@@ -108,7 +108,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "bytes": 117421,
-   "hash": "sha256:c49560dd525efb13685c1d0a2329ee6bedfa36b77d91cd488256f29a1d883fac",
+   "hash": "sha256:08c8682e66332181241982d1fdabb457067604d7faaca787c3a6c5fb0334dc60",
    "profile": "tabular-data-resource",
    "schema": {
     "fields": [
@@ -172,8 +172,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 140529,
-   "hash": "sha256:22ae18976339fac333629f5021e904f90dc9772c352f9aa42064c4f64d99e6c7",
+   "bytes": 140592,
+   "hash": "sha256:5e41c1e8f6cf0e42f27a7ab7153b15687ad1395fca4b62585a7b5dd6dafa4f9f",
    "profile": "tabular-data-resource",
    "schema": {
     "fields": [
